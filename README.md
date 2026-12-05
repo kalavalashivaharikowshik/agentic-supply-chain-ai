@@ -5,7 +5,14 @@ simulates their impact with a digital twin, and **autonomously places
 replenishment orders**, with each decision checked against budget and business
 rules and explained in plain language.
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://agentic-supply-chain-ai.streamlit.app/)
 ![CI](https://github.com/kalavalashivaharikowshik/agentic-supply-chain-ai/actions/workflows/ci.yml/badge.svg)
+
+### 🔗 Live demo: **https://agentic-supply-chain-ai.streamlit.app/**
+
+Open the link and click **🧠 Run Agent Cycle** in the sidebar to watch the agents
+detect low stock, pick suppliers and place purchase orders. Demo data resets
+whenever the app restarts; use **♻ Reset Demo Data** to start over at any time.
 
 ---
 
@@ -68,6 +75,9 @@ tests/              Pytest suite (54 tests)
 ```
 
 ## 🚀 Quick start (zero setup)
+
+No install needed to try it: use the **[live demo](https://agentic-supply-chain-ai.streamlit.app/)**.
+To run it locally:
 
 With no database configured, the app creates and seeds a local SQLite database automatically.
 
